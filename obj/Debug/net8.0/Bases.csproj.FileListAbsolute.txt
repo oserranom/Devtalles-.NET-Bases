@@ -1,0 +1,15 @@
+C:\Users\Oscar\Desktop\Projects\NET Devtalles\Bases\bin\Debug\net8.0\Bases.exe
+C:\Users\Oscar\Desktop\Projects\NET Devtalles\Bases\bin\Debug\net8.0\Bases.deps.json
+C:\Users\Oscar\Desktop\Projects\NET Devtalles\Bases\bin\Debug\net8.0\Bases.runtimeconfig.json
+C:\Users\Oscar\Desktop\Projects\NET Devtalles\Bases\bin\Debug\net8.0\Bases.dll
+C:\Users\Oscar\Desktop\Projects\NET Devtalles\Bases\bin\Debug\net8.0\Bases.pdb
+C:\Users\Oscar\Desktop\Projects\NET Devtalles\Bases\obj\Debug\net8.0\Bases.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Oscar\Desktop\Projects\NET Devtalles\Bases\obj\Debug\net8.0\Bases.AssemblyInfoInputs.cache
+C:\Users\Oscar\Desktop\Projects\NET Devtalles\Bases\obj\Debug\net8.0\Bases.AssemblyInfo.cs
+C:\Users\Oscar\Desktop\Projects\NET Devtalles\Bases\obj\Debug\net8.0\Bases.csproj.CoreCompileInputs.cache
+C:\Users\Oscar\Desktop\Projects\NET Devtalles\Bases\obj\Debug\net8.0\Bases.sourcelink.json
+C:\Users\Oscar\Desktop\Projects\NET Devtalles\Bases\obj\Debug\net8.0\Bases.dll
+C:\Users\Oscar\Desktop\Projects\NET Devtalles\Bases\obj\Debug\net8.0\refint\Bases.dll
+C:\Users\Oscar\Desktop\Projects\NET Devtalles\Bases\obj\Debug\net8.0\Bases.pdb
+C:\Users\Oscar\Desktop\Projects\NET Devtalles\Bases\obj\Debug\net8.0\Bases.genruntimeconfig.cache
+C:\Users\Oscar\Desktop\Projects\NET Devtalles\Bases\obj\Debug\net8.0\ref\Bases.dll

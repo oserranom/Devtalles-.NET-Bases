@@ -23,9 +23,25 @@ public class Product : IProduct
         Price -= discountAmount; 
     }
 
-    public string GetDescription()
+    public virtual string GetDescription()
     {
         return $"{Name} - {Price:C}";
     }
 
+}
+
+class ServiceProduct : Product
+{
+    public int DurationDays {get; set;}
+
+    //con base() llamamos al constructo super
+    public ServiceProduct(string name, decimal price, int duration) : base(name, price)
+    {
+        DurationDays = duration;
+    }
+
+    public override string GetDescription()
+    {
+        return $"{base.GetDescription()} - Duración: {DurationDays}";
+    }
 }
