@@ -6,10 +6,23 @@ class Program
 {
     static void Main()
     {
-        var laptop = new Product("Laptop", 1200);
-        System.Console.WriteLine(laptop.GetDescription());
+        // var laptop = new Product("Laptop", 1200);
+        // System.Console.WriteLine(laptop.GetDescription());
 
-        var soporte = new ServiceProduct("Soporte técnico", 300, 30);
-        System.Console.WriteLine(soporte.GetDescription());
+        // var soporte = new ServiceProduct("Soporte técnico", 300, 30);
+        // System.Console.WriteLine(soporte.GetDescription());
+
+        // var productDto = ProductAdapter.ToDto(laptop);
+        // System.Console.WriteLine($"{productDto.Name} - {productDto.Price}  - {productDto.Code}");
+
+        //Inyección de dependencias:
+        ILabelService labelService = new LabelService();
+        var manager = new ProductManager(labelService);
+
+        var monitor = new Product("Monitor", 100);
+        var installation = new ServiceProduct("Instalación de monitor", 20, 30); 
+
+        manager.PrintLabel(monitor);
+        manager.PrintLabel(installation); 
     }
 }
