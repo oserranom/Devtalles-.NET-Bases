@@ -4,7 +4,7 @@ using Bases.Fundamentals;
 
 class Program
 {
-    static void Main()
+    static async Task Main()
     {
         // var laptop = new Product("Laptop", 1200);
         // System.Console.WriteLine(laptop.GetDescription());
@@ -16,13 +16,17 @@ class Program
         // System.Console.WriteLine($"{productDto.Name} - {productDto.Price}  - {productDto.Code}");
 
         //Inyección de dependencias:
-        ILabelService labelService = new LabelService();
-        var manager = new ProductManager(labelService);
+        // ILabelService labelService = new LabelService();
+        // var manager = new ProductManager(labelService);
 
-        var monitor = new Product("Monitor", 100);
-        var installation = new ServiceProduct("Instalación de monitor", 20, 30); 
+        // var monitor = new Product("Monitor", 100);
+        // var installation = new ServiceProduct("Instalación de monitor", 20, 30); 
 
-        manager.PrintLabel(monitor);
-        manager.PrintLabel(installation); 
+        // manager.PrintLabel(monitor);
+        // manager.PrintLabel(installation); 
+
+        //Async methods
+        var firstProduct = await new ProductRepository().GetProduct(1); 
+        System.Console.WriteLine($"{firstProduct.Name} - {firstProduct.Price}");
     }
 }
